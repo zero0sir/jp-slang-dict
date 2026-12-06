@@ -1,0 +1,13 @@
+id: com.rikka.cyime.plugin.jp_slang
+name: 日语流行语联想
+icon: "語"
+description: 日语打流行语、新词时，本地词表命中的直接塞到候选第一位（如 どぱがき→ドパガキ、かえるか→蛙化）。词表可联网更新：在设置里填在线词库 JSON 地址后点「更新在线词库」。不填地址时只用内置词表，不联网。
+version: 0.1.2
+type: tool
+activation: multi
+entry: main.lua
+minHostVersion: 1.15.75
+network:
+  allowCustomHosts: true
+capabilities:
+  candidate_transform: true
